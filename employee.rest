@@ -1,0 +1,6 @@
+GET http://localhost:3000/recipes
+Content-Type: application/json
+
+
+GET http://localhost:3000/recipes/697d203eff81e6847d92c38c
+Content-Type: application/json
