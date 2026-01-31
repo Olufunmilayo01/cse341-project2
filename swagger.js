@@ -5,8 +5,8 @@ const doc = {
     title: "My API",
     description: "Employee API and Inventory API",
   },
-  host: "localhost:3000",
-  schemes: ["http", "https"],
+  host: "cse341-project2-wczt.onrender.com",
+  schemes: ["https"],
 };
 
 const outputFile = "./swagger.json";
